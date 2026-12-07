@@ -5,6 +5,7 @@ import joblib
 from pathlib import Path
 
 st.set_page_config(page_title="Telco Customer Churn Prediction", page_icon="📊")
+st.image("telecom_banner.png", use_container_width=True)
 
 MODEL_PATH = Path(__file__).parent / "tuned_random_forest_model.joblib"
 
