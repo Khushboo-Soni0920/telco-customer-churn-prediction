@@ -2,6 +2,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 from pathlib import Path
+BANNER_PATH = Path("telecom_banner.png")
 
 st.set_page_config(
     page_title="Telco Customer Churn | Prediction Dashboard",
