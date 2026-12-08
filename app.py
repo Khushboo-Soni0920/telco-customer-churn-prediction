@@ -1,6 +1,17 @@
+import streamlit as st
+import pandas as pd
+import joblib
+from pathlib import Path
+
+st.set_page_config(
+    page_title="Telco Customer Churn | Prediction Dashboard",
+    page_icon="📡",
+    layout="wide",
+    initial_sidebar_state="collapsed",
+)
 
 # Light-theme styling
-# ------------------------------------------------------------
+# --------------------------------
 st.markdown(
     """
     <style>
