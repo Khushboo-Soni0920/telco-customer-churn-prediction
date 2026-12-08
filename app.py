@@ -3,6 +3,7 @@ import pandas as pd
 import joblib
 from pathlib import Path
 BANNER_PATH = Path("telecom_banner.png")
+MODEL_PATH = Path("tuned_random_forest_model.joblib")
 
 st.set_page_config(
     page_title="Telco Customer Churn | Prediction Dashboard",
